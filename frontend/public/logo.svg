@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <!-- Dark navy ring (top-left) -->
+  <circle cx="80" cy="75" r="38" stroke="#1E3050" stroke-width="14" fill="none"/>
+  <!-- Teal ring (bottom-right) -->
+  <circle cx="120" cy="115" r="38" stroke="#1A7A6E" stroke-width="14" fill="none"/>
+  <!-- Center H shape cutout effect via rectangles -->
+  <rect x="91" y="60" width="10" height="70" fill="white"/>
+  <rect x="73" y="87" width="54" height="10" fill="white"/>
+</svg>
